@@ -56,7 +56,7 @@ func (m model) Update(msg tea.Msg) (tea.Model, tea.Cmd){
 }
 
 func (m model) View() tea.View {
-    s := "What should we buy at the market"
+    s := "\nWhat should we buy at the market\n"
 
     for i, choice := range m.choices {
         cursor := " " // no cursor
@@ -70,7 +70,7 @@ func (m model) View() tea.View {
             checked = "x"
         }
 
-        s += fmt.Sprintf("%s [%s] %s\n", cursor, checked, choice)
+        s += fmt.Sprintf("\n%s [%s] %s\n", cursor, checked, choice)
     }
 
     s += "\npress ctrl + c or q to quit.\n"
